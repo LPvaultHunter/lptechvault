@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#05070b">
+  <meta name="description" content="Portfólio de LPtechVault: estudante do último período de ADS, com 1 ano de experiência em desenvolvimento web, APIs e automações.">
+  <title>LPtechVault — Sites com personalidade</title>
+  <link rel="icon" type="image/png" href="assets/lptechvault-logo.png">
+  <link rel="apple-touch-icon" href="assets/lptechvault-logo.png">
+  <meta property="og:image" content="assets/lptechvault-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar" id="topo">
+    <a class="brand" href="#topo" aria-label="LPtechVault, início">
+      <span class="brand-symbol"><img src="assets/lptechvault-logo.png" alt=""></span>
+      <span class="brand-name">LPtechVault</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menu">
+      <span></span><span></span>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Navegação principal">
+      <a href="#projetos">Projetos</a>
+      <a href="#sobre">Sobre</a>
+      <a class="nav-contact" href="#contato">Vamos conversar <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="code-rain" aria-hidden="true">
+        <div class="rain-track">
+          <div class="rain-sheet">
+            <pre><span class="code-purple">&lt;section</span> <span class="code-blue">class</span>=<span class="code-orange">"portfolio"</span><span class="code-purple">&gt;</span>
+<span class="code-muted">  // ideias viram projetos</span>
+  <span class="code-purple">const</span> foco = <span class="code-green">"experiência"</span>;
+  <span class="code-purple">function</span> <span class="code-yellow">criarSite</span>() {
+    <span class="code-purple">return</span> <span class="code-blue">interface</span>({
+      <span class="code-blue">design</span>: <span class="code-green">"com intenção"</span>,
+      <span class="code-blue">mobile</span>: <span class="code-orange">true</span>,
+      <span class="code-blue">ideia</span>: foco
+    });
+  }
+  <span class="code-yellow">deploy</span>(projeto);
+<span class="code-purple">&lt;/section&gt;</span>
+<span class="code-muted">// feito com cuidado</span>
+<span class="code-purple">const</span> <span class="code-blue">site</span> = <span class="code-yellow">abrirProjeto</span>();
+<span class="code-purple">if</span> (site.<span class="code-blue">pronto</span>) {
+  <span class="code-yellow">publicar</span>(site);
+}
+<span class="code-purple">export default</span> site;</pre>
+            <pre><span class="code-purple">import</span> { ideia } <span class="code-purple">from</span> <span class="code-green">'conversa'</span>;
+
+<span class="code-purple">async function</span> <span class="code-yellow">construir</span>() {
+  <span class="code-purple">const</span> detalhes = <span class="code-purple">await</span> <span class="code-yellow">ouvir</span>();
+  <span class="code-purple">return</span> {
+    <span class="code-blue">marca</span>: detalhes.<span class="code-blue">essência</span>,
+    <span class="code-blue">layout</span>: <span class="code-green">'responsivo'</span>,
+    <span class="code-blue">código</span>: <span class="code-orange">'limpo'</span>
+  };
+}
+<span class="code-yellow">construir</span>().then(<span class="code-yellow">publicar</span>);
+<span class="code-muted">// simples de usar, bom de ver</span>
+<span class="code-purple">const</span> cuidado = <span class="code-orange">true</span>;
+<span class="code-purple">while</span> (cuidado) {
+  <span class="code-yellow">polirDetalhes</span>();
+}
+<span class="code-purple">git commit</span> -m <span class="code-green">"feito"</span>;</pre>
+            <pre><span class="code-purple">.hero</span> {
+  <span class="code-blue">display</span>: <span class="code-green">grid</span>;
+  <span class="code-blue">min-height</span>: <span class="code-orange">100vh</span>;
+  <span class="code-blue">color</span>: <span class="code-orange">#f5f7ff</span>;
+  <span class="code-blue">background</span>: <span class="code-yellow">radial-gradient</span>(
+    <span class="code-orange">circle</span>, #102444, #05070b
+  );
+}
+<span class="code-purple">@media</span> (<span class="code-blue">max-width</span>: 720px) {
+  <span class="code-purple">.hero</span> {
+    <span class="code-blue">grid-template-columns</span>: <span class="code-orange">1fr</span>;
+  }
+}
+<span class="code-muted">/* detalhes com intenção */</span>
+<span class="code-purple">.button:hover</span> {
+  <span class="code-blue">transform</span>: <span class="code-yellow">translateY</span>(-2px);
+}</pre>
+            <pre><span class="code-purple">const</span> skills = [
+  <span class="code-green">'JavaScript'</span>, <span class="code-green">'Python'</span>,
+  <span class="code-green">'HTML'</span>, <span class="code-green">'CSS'</span>,
+  <span class="code-green">'SQL'</span>, <span class="code-green">'APIs'</span>
+];
+
+<span class="code-purple">for</span> (<span class="code-purple">const</span> skill <span class="code-purple">of</span> skills) {
+  <span class="code-yellow">aprender</span>(skill);
+  <span class="code-yellow">construir</span>(skill);
+}
+<span class="code-muted">// um passo de cada vez</span>
+<span class="code-purple">const</span> próximo = {
+  <span class="code-blue">objetivo</span>: <span class="code-green">'resolver'</span>,
+  <span class="code-blue">processo</span>: <span class="code-green">'com cuidado'</span>
+};
+<span class="code-yellow">seguir</span>(próximo);</pre>
+            <pre><span class="code-purple">&lt;main&gt;</span>
+  <span class="code-purple">&lt;article</span> <span class="code-blue">aria-label</span>=<span class="code-green">"projeto"</span><span class="code-purple">&gt;</span>
+    <span class="code-purple">&lt;h1&gt;</span>Feito pra aparecer<span class="code-purple">&lt;/h1&gt;</span>
+    <span class="code-purple">&lt;p&gt;</span>Uma boa ideia merece espaço.<span class="code-purple">&lt;/p&gt;</span>
+    <span class="code-purple">&lt;a</span> <span class="code-blue">href</span>=<span class="code-orange">"#projetos"</span><span class="code-purple">&gt;</span>
+      Ver projetos
+    <span class="code-purple">&lt;/a&gt;</span>
+  <span class="code-purple">&lt;/article&gt;</span>
+<span class="code-purple">&lt;/main&gt;</span>
+<span class="code-muted">// acessível em toda tela</span>
+<span class="code-purple">const</span> pessoa = <span class="code-yellow">visitarSite</span>();
+<span class="code-purple">await</span> <span class="code-yellow">mostrarTrabalho</span>(pessoa);</pre>
+          </div>
+          <div class="rain-sheet" aria-hidden="true">
+            <pre><span class="code-purple">&lt;section</span> <span class="code-blue">class</span>=<span class="code-orange">"portfolio"</span><span class="code-purple">&gt;</span>
+<span class="code-muted">  // ideias viram projetos</span>
+  <span class="code-purple">const</span> foco = <span class="code-green">"experiência"</span>;
+  <span class="code-purple">function</span> <span class="code-yellow">criarSite</span>() {
+    <span class="code-purple">return</span> <span class="code-blue">interface</span>({
+      <span class="code-blue">design</span>: <span class="code-green">"com intenção"</span>,
+      <span class="code-blue">mobile</span>: <span class="code-orange">true</span>,
+      <span class="code-blue">ideia</span>: foco
+    });
+  }
+  <span class="code-yellow">deploy</span>(projeto);
+<span class="code-purple">&lt;/section&gt;</span>
+<span class="code-muted">// feito com cuidado</span>
+<span class="code-purple">const</span> <span class="code-blue">site</span> = <span class="code-yellow">abrirProjeto</span>();
+<span class="code-purple">if</span> (site.<span class="code-blue">pronto</span>) {
+  <span class="code-yellow">publicar</span>(site);
+}
+<span class="code-purple">export default</span> site;</pre>
+            <pre><span class="code-purple">import</span> { ideia } <span class="code-purple">from</span> <span class="code-green">'conversa'</span>;
+
+<span class="code-purple">async function</span> <span class="code-yellow">construir</span>() {
+  <span class="code-purple">const</span> detalhes = <span class="code-purple">await</span> <span class="code-yellow">ouvir</span>();
+  <span class="code-purple">return</span> {
+    <span class="code-blue">marca</span>: detalhes.<span class="code-blue">essência</span>,
+    <span class="code-blue">layout</span>: <span class="code-green">'responsivo'</span>,
+    <span class="code-blue">código</span>: <span class="code-orange">'limpo'</span>
+  };
+}
+<span class="code-yellow">construir</span>().then(<span class="code-yellow">publicar</span>);
+<span class="code-muted">// simples de usar, bom de ver</span>
+<span class="code-purple">const</span> cuidado = <span class="code-orange">true</span>;
+<span class="code-purple">while</span> (cuidado) {
+  <span class="code-yellow">polirDetalhes</span>();
+}
+<span class="code-purple">git commit</span> -m <span class="code-green">"feito"</span>;</pre>
+            <pre><span class="code-purple">.hero</span> {
+  <span class="code-blue">display</span>: <span class="code-green">grid</span>;
+  <span class="code-blue">min-height</span>: <span class="code-orange">100vh</span>;
+  <span class="code-blue">color</span>: <span class="code-orange">#f5f7ff</span>;
+  <span class="code-blue">background</span>: <span class="code-yellow">radial-gradient</span>(
+    <span class="code-orange">circle</span>, #102444, #05070b
+  );
+}
+<span class="code-purple">@media</span> (<span class="code-blue">max-width</span>: 720px) {
+  <span class="code-purple">.hero</span> {
+    <span class="code-blue">grid-template-columns</span>: <span class="code-orange">1fr</span>;
+  }
+}
+<span class="code-muted">/* detalhes com intenção */</span>
+<span class="code-purple">.button:hover</span> {
+  <span class="code-blue">transform</span>: <span class="code-yellow">translateY</span>(-2px);
+}</pre>
+            <pre><span class="code-purple">const</span> skills = [
+  <span class="code-green">'JavaScript'</span>, <span class="code-green">'Python'</span>,
+  <span class="code-green">'HTML'</span>, <span class="code-green">'CSS'</span>,
+  <span class="code-green">'SQL'</span>, <span class="code-green">'APIs'</span>
+];
+
+<span class="code-purple">for</span> (<span class="code-purple">const</span> skill <span class="code-purple">of</span> skills) {
+  <span class="code-yellow">aprender</span>(skill);
+  <span class="code-yellow">construir</span>(skill);
+}
+<span class="code-muted">// um passo de cada vez</span>
+<span class="code-purple">const</span> próximo = {
+  <span class="code-blue">objetivo</span>: <span class="code-green">'resolver'</span>,
+  <span class="code-blue">processo</span>: <span class="code-green">'com cuidado'</span>
+};
+<span class="code-yellow">seguir</span>(próximo);</pre>
+            <pre><span class="code-purple">&lt;main&gt;</span>
+  <span class="code-purple">&lt;article</span> <span class="code-blue">aria-label</span>=<span class="code-green">"projeto"</span><span class="code-purple">&gt;</span>
+    <span class="code-purple">&lt;h1&gt;</span>Feito pra aparecer<span class="code-purple">&lt;/h1&gt;</span>
+    <span class="code-purple">&lt;p&gt;</span>Uma boa ideia merece espaço.<span class="code-purple">&lt;/p&gt;</span>
+    <span class="code-purple">&lt;a</span> <span class="code-blue">href</span>=<span class="code-orange">"#projetos"</span><span class="code-purple">&gt;</span>
+      Ver projetos
+    <span class="code-purple">&lt;/a&gt;</span>
+  <span class="code-purple">&lt;/article&gt;</span>
+<span class="code-purple">&lt;/main&gt;</span>
+<span class="code-muted">// acessível em toda tela</span>
+<span class="code-purple">const</span> pessoa = <span class="code-yellow">visitarSite</span>();
+<span class="code-purple">await</span> <span class="code-yellow">mostrarTrabalho</span>(pessoa);</pre>
+          </div>
+        </div>
+      </div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> Estúdio digital · Belo Horizonte, Brasil</p>
+        <h1 id="hero-title">Um bom site faz<br>seu trabalho <em>aparecer.</em></h1>
+        <p class="hero-lead">Criamos experiências digitais com intenção, cuidado e a cara de cada negócio.</p>
+        <div class="hero-actions">
+          <a class="button button-blue floaty" href="#projetos">Conheça os projetos</a>
+          <a class="quiet-link" href="#sobre">Um pouco sobre a gente</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-orbit orbit-one"></div>
+        <div class="hero-orbit orbit-two"></div>
+        <div class="hero-sticker sticker-top">IDEIA <b>+</b> CUIDADO</div>
+        <div class="plaque-frame"><img class="brand-plaque" src="assets/lptechvault-logo.png" alt=""></div>
+        <div class="hero-note"><span class="note-line"></span><span>feito pra<br>ser lembrado</span></div>
+        <span class="hero-star star-one">✳</span>
+        <span class="hero-star star-two">✳</span>
+      </div>
+      <div class="hero-bottom"><span>PORTFÓLIO SELECIONADO</span><span class="hero-rule"></span><span>2026</span></div>
+    </section>
+
+    <div class="site-video-bg" aria-hidden="true">
+      <video class="site-video is-active" muted playsinline preload="none">
+        <source src="assets/coffee-background.mp4" type="video/mp4">
+      </video>
+      <video class="site-video" muted playsinline preload="none" aria-hidden="true">
+        <source src="assets/coffee-background.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <div class="tech-ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>IDEIA EM MOVIMENTO <b>✳</b> JAVASCRIPT <b>✳</b> PYTHON <b>✳</b> C <b>✳</b> SQL <b>✳</b> HTML / CSS <b>✳</b> APIS <b>✳</b> AUTOMAÇÕES <b>✳</b></span>
+        <span>IDEIA EM MOVIMENTO <b>✳</b> JAVASCRIPT <b>✳</b> PYTHON <b>✳</b> C <b>✳</b> SQL <b>✳</b> HTML / CSS <b>✳</b> APIS <b>✳</b> AUTOMAÇÕES <b>✳</b></span>
+      </div>
+    </div>
+
+    <section class="projects section-pad" id="projetos" aria-labelledby="projects-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div><p class="eyebrow">Trabalho que fala por si</p><h2 id="projects-title">Projetos em <em>vitrine.</em></h2></div>
+          <div class="projects-aside">
+            <p class="section-intro">Cada negócio tem um jeito próprio de receber as pessoas. O site precisa mostrar isso logo de cara.</p>
+          </div>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card project-oasis reveal">
+            <a class="project-image" href="projetos/chacara-oasis/index.html" aria-label="Abrir projeto Chácara Oasis">
+              <img src="projetos/chacara-oasis/assets/instagram/piscina-e-chacara.webp" alt="Piscina e área verde da Chácara Oasis" loading="lazy">
+              <span class="image-index">01</span><span class="image-open" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-info">
+              <div><p class="project-type">Espaço para eventos · São José dos Campos</p><h3>Chácara Oasis</h3></div>
+              <p class="project-desc">Apresentação do espaço, galeria com lightbox e navegação adaptada para celular.</p>
+              <div class="project-stack" aria-label="Tecnologias: HTML5, CSS3 e JavaScript">
+                <span class="stack-label">TECNOLOGIAS</span><span class="stack-chip">HTML5</span><span class="stack-chip">CSS3</span><span class="stack-chip">JavaScript</span>
+              </div>
+              <div class="project-bottom"><span class="project-tag">Site institucional</span><a href="projetos/chacara-oasis/index.html">Ver projeto <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+
+          <article class="project-card project-365 reveal">
+            <a class="project-image" href="projetos/espaco-festa-365/index.html" aria-label="Abrir projeto Espaço Festa 365">
+              <img src="projetos/espaco-festa-365/assets/portaria-365-editada.jpg" alt="Entrada do Espaço Festa 365, no Barreiro" loading="lazy">
+              <span class="image-index">02</span><span class="image-open" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-info">
+              <div><p class="project-type">Salão de festas · Barreiro, Belo Horizonte</p><h3>Espaço Festa 365</h3></div>
+              <p class="project-desc">Galeria com lightbox, calendário interativo e consulta de datas com mensagem pronta no WhatsApp.</p>
+              <div class="project-stack" aria-label="Tecnologias: HTML5, CSS3 e JavaScript">
+                <span class="stack-label">TECNOLOGIAS</span><span class="stack-chip">HTML5</span><span class="stack-chip">CSS3</span><span class="stack-chip">JavaScript</span>
+              </div>
+              <div class="project-bottom"><span class="project-tag">Site institucional</span><a href="projetos/espaco-festa-365/index.html">Ver projeto <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+
+          <article class="project-card project-next reveal">
+            <div class="next-art" aria-label="Projeto em desenvolvimento para Cristina Menezes">
+              <div class="next-corner">PRÓXIMO CAPÍTULO</div>
+              <span class="next-spark" aria-hidden="true">✳</span>
+              <span class="next-count">03</span>
+              <p>UMA NOVA HISTÓRIA<br><b>ESTÁ SENDO PREPARADA</b></p>
+              <span class="next-progress"><i></i></span>
+            </div>
+            <div class="project-info">
+              <div><p class="project-type">Cerimonial · Em desenvolvimento</p><h3>Cristina Menezes</h3></div>
+              <p class="project-desc">Estamos finalizando um espaço digital para celebrar histórias com a mesma presença da Cristina.</p>
+              <div class="project-stack project-stack-pending"><span class="stack-label">TECNOLOGIAS</span><span class="stack-note">Atualizo ao concluir o projeto</span></div>
+              <div class="project-bottom"><span class="project-tag tag-progress">Em breve</span><span class="coming-soon">Revelamos em breve <span aria-hidden="true">↗</span></span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section-pad" id="sobre" aria-labelledby="about-title">
+      <div class="wrap about-layout">
+        <div class="about-sign" aria-hidden="true"><span>DESIGN</span><b>COM</b><i>INTENÇÃO.</i><span class="about-scribble">↗</span></div>
+        <div class="about-copy">
+          <p class="eyebrow">Sobre a LPtechVault</p>
+          <h2 id="about-title">A gente gosta de site com <em>presença.</em></h2>
+          <p>Sou estudante do último período de Análise e Desenvolvimento de Sistemas (ADS) e tenho 1 ano de experiência prática criando soluções digitais.</p>
+          <p>Trabalho com JavaScript, Python, C, SQL, HTML e CSS, integração de APIs e automações. Gosto de entender a necessidade antes de escrever código e transformar ideias em experiências simples de usar.</p>
+          <a class="quiet-link about-link" href="#contato">Tem uma ideia? Vamos conversar <span aria-hidden="true">→</span></a>
+          <div class="skills-cloud" aria-label="Linguagens e ferramentas: JavaScript, Python, C, SQL, HTML e CSS, APIs e automações">
+            <span class="skill skill-js">JavaScript</span><span class="skill skill-py">Python</span>
+            <span class="skill skill-c">C</span><span class="skill skill-sql">SQL</span>
+            <span class="skill skill-html">HTML/CSS</span><span class="skill skill-api">APIs</span>
+            <span class="skill skill-auto">Automações</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section-pad" id="contato" aria-labelledby="contact-title">
+      <div class="wrap contact-box">
+        <div class="block-loop" aria-hidden="true">
+          <div class="block-board">
+            <div class="four-stack">              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+            </div>
+            <div class="block-piece piece-i piece-i-first"><i></i><i></i><i></i><i></i></div>
+            <div class="block-piece piece-i piece-i-second"><i></i><i></i><i></i><i></i></div>
+            <span class="clear-row clear-a"></span>
+            <span class="combo-step combo-one">4-WIDE<br><b>COMBO x1</b></span>
+            <span class="combo-step combo-two">4-WIDE<br><b>COMBO x2</b></span>
+          </div>
+        </div>
+        <p class="eyebrow">Seu próximo projeto começa aqui</p>
+        <h2 id="contact-title">Vamos fazer<br><em>algo seu?</em></h2>
+        <p class="contact-copy">Conta pra gente o que você está imaginando. A primeira conversa é sem roteiro complicado.</p>
+        <a class="button button-red floaty" href="https://wa.me/5531983064851?text=Ol%C3%A1%2C%20vi%20o%20portf%C3%B3lio%20da%20LPtechVault%20e%20quero%20conversar%20sobre%20um%20site." target="_blank" rel="noopener noreferrer">Chamar no WhatsApp <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="brand footer-brand" href="#topo" aria-label="LPtechVault, voltar ao início"><span class="brand-symbol"><img src="assets/lptechvault-logo.png" alt=""></span><span class="brand-name">LPtechVault</span></a>
+      <p>Feito com cuidado em cada detalhe.</p>
+      <a class="back-top" href="#topo">Voltar ao topo <span aria-hidden="true">↑</span></a>
+      <small>© <span id="year"></span> LPtechVault</small>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
