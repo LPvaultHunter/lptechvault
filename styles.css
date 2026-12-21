@@ -17,14 +17,21 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { min-width: 320px; }
+html {
+  width: 100%;
+  min-width: 320px;
+  max-width: 100%;
+  overflow-x: hidden;
+}
 body {
+  width: 100%;
+  min-width: 320px;
   margin: 0;
   background: #05070b;
   color: var(--ink);
   font-family: var(--body);
   -webkit-font-smoothing: antialiased;
-  overflow-x: clip;
+  overflow-x: hidden;
 }
 img { display: block; max-width: 100%; }
 .site-video-bg { position: fixed; z-index: 0; inset: 0; overflow: hidden; background: #05070b; opacity: 0; pointer-events: none; transition: opacity .45s ease; }
@@ -77,6 +84,7 @@ button { font: inherit; }
 
 .hero {
   position: relative;
+  overflow-x: clip;
   min-height: 660px;
   padding-top: 107px;
   padding-bottom: 68px;
@@ -201,7 +209,7 @@ h2 em { color: #ff5364; font-style: normal; text-shadow: 0 0 3px #ef263b55, 0 0 
 .ticker-track b { padding-inline: 12px; color: #4dc3ff; font-size: 13px; text-shadow: 0 0 12px #35b9ff9c; }
 @keyframes ticker-roll { to { transform: translateX(-50%); } }
 
-.projects { background: #080c1278; border-top: 1px solid #ffffff0d; }
+.projects { overflow-x: clip; background: #080c1278; border-top: 1px solid #ffffff0d; }
 .section-head { display: flex; align-items: end; justify-content: space-between; gap: 50px; margin-bottom: 52px; }
 .section-head .eyebrow, .about-copy .eyebrow { margin-bottom: 14px; }
 h2 { margin-bottom: 0; color: var(--blue-deep); font-size: clamp(38px, 5vw, 62px); font-weight: 800; line-height: 1.02; letter-spacing: -.07em; }
@@ -246,7 +254,7 @@ h2 { margin-bottom: 0; color: var(--blue-deep); font-size: clamp(38px, 5vw, 62px
 .tag-progress { border-color: #922c3b75; background: #2b151b; color: #d9828d; }
 .coming-soon { color: #8d9bb0; font-weight: 600; }
 
-.about { background: #05070b80; }
+.about { overflow-x: clip; background: #05070b80; }
 .about-layout { display: grid; grid-template-columns: .85fr 1.15fr; align-items: center; gap: 11%; }
 .about-sign { position: relative; min-height: 390px; padding: 57px 34px; display: flex; flex-direction: column; justify-content: center; background: linear-gradient(142deg, #112e53, #0a111d 70%); color: white; overflow: hidden; border: 1px solid #35b9ff35; border-radius: 12px; box-shadow: 0 0 36px #35b9ff14, 12px 14px 0 #15202e; transform: rotate(-2deg); }
 .about-sign::before, .about-sign::after { content: ""; position: absolute; border: 1px solid #ffffff24; border-radius: 50%; }
@@ -271,7 +279,7 @@ h2 { margin-bottom: 0; color: var(--blue-deep); font-size: clamp(38px, 5vw, 62px
 .skill-auto { top: 228px; right: 0; animation-delay: 6s; }
 @keyframes skill-glow { 0%, 8%, 85%, 100% { opacity: 0; transform: translateY(7px); } 20%, 66% { opacity: .82; transform: translateY(0); } }
 
-.contact { padding-top: 74px; padding-bottom: 76px; background: #080c1278; }
+.contact { overflow-x: clip; padding-top: 74px; padding-bottom: 76px; background: #080c1278; }
 .contact-box { position: relative; min-height: 440px; padding: 69px 9%; overflow: hidden; border: 1px solid #35b9ff33; border-radius: 14px; background: radial-gradient(ellipse at 82% 15%, #16365dd9 0, transparent 45%), linear-gradient(115deg, #0c1625df, #070b11df 70%); color: white; box-shadow: 0 14px 45px #0006; }
 .contact-box::before { content: ""; position: absolute; width: 430px; height: 430px; right: -30px; bottom: -270px; border: 1px solid #ffffff22; border-radius: 50%; box-shadow: 0 0 0 42px #ffffff08, 0 0 0 84px #ffffff07; }
 .contact-box .eyebrow { position: relative; z-index: 1; color: #b7c9e9; }
